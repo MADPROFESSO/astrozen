@@ -1,10 +1,10 @@
 import type { SiteConfig, SiteContent } from "../types";
 
 export const SITE_CONFIG: SiteConfig = {
-  title: "Alejandro Múnez — Mobile & Web Developer",
-  author: "Alejandro Múnez Cuntez",
+  title: "Eric Bernal — Azure Data Engineer",",
+  author: "Eric Bernal",
   description:
-    "Software Engineer based in San Francisco, USA. I specialize in UI design, web and mobile application development and maintenance.",
+  "Azure Data Engineer specialized in Databricks, API Management, CI/CD pipelines and enterprise cloud integrations.",
   lang: "en",
   siteLogo: "/alejandro-small.jpg",
   navLinks: [
@@ -14,8 +14,8 @@ export const SITE_CONFIG: SiteConfig = {
   ],
   socialLinks: [
     { text: "Twitter", href: "https://github.com/immois/astro-zen" },
-    { text: "LinkedIn", href: "https://github.com/immois/astro-zen" },
-    { text: "Github", href: "https://github.com/immois/astro-zen" },
+    { text: "LinkedIn", href: "linkedin.com/in/eric-bernal-06b835218" },
+    { text: "Github", href: "https://github.com/MADPROFESSO" },
     { text: "Youtube", href: "https://github.com/immois/astro-zen" },
     { text: "Dribbble", href: "https://github.com/immois/astro-zen" },
   ],
@@ -25,41 +25,44 @@ export const SITE_CONFIG: SiteConfig = {
 
 export const SITE_CONTENT: SiteContent = {
   hero: {
-    name: "Alejandro Múnez",
-    specialty: "Mobile & Web Developer",
+    name: "Eric Bernal",
+    specialty: "Azure Data Engineer | Databricks | API Management | AI Solutions",
     summary:
-      "Developer based in San Francisco, USA. I specialize in UI design, web and mobile application development and maintenance.",
-    email: "example@email.com",
+      "Cloud and Data Engineer focused on Azure integrations, Databricks pipelines, API Management, DevOps automation and AI-driven enterprise solutions.",
+    email: "eric.campl19@gmail.com",
   },
   experience: [
     {
-      company: "Zalmart",
-      position: "Lead Android Developer",
-      startDate: "May 2018",
-      endDate: "Sept 2020",
-      summary: [
-        "Implemented advanced memory management and code optimization techniques, resulting in a reduction in application load time by 40% and a decrease in crashes by 25%. This significantly improved user experience and increased user retention by 20%.",
-        "I led a team of developers in building and integrating new features using Jetpack Android components such as LiveData and ViewModel. This enabled us to build scalable and maintainable applications, reducing the crash rate by 20% and speeding up the time to delivery of new features by 15%.",
-        "Integrated Google Pay for in-app purchases, resulting in a 35% increase in mobile transaction revenue. Additionally, implemented Firebase Analytics to gain insights into user behavior, enabling data-driven optimizations and a 30% increase in user retention.",
-      ],
+      company: "Capgemini",
+      position: "Azure Data Engineer"",
+      startDate: "May 2024",
+      endDate: "Present",
+      summary:[
+  "Designed and implemented Azure API Management integrations for enterprise APIs using Named Values and Azure Key Vault.",
+  "Developed CI/CD pipelines for APIM deployments using Azure DevOps YAML pipelines.",
+  "Built Databricks ingestion frameworks handling incremental and full SAP ECC data loads using Delta Lake.",
+],
     },
     {
-      company: "Bankit",
-      position: "Mobile Developer",
-      startDate: "Feb 2017",
-      endDate: "May 2018",
-      summary: [
-        "I designed and developed a mobile application using Flutter, allowing it to be deployed on both Android and iOS with a single codebase. This reduced development time by 50% and maintenance costs by 30%, facilitating a consistent user experience on both platforms.",
-        "I integrated biometric authentication and data encryption, significantly improving the security of user data. This implementation resulted in a 40% increase in user trust and a 25% reduction in unauthorized access attempts.",
-      ],
-    },
+      company: "ION Financiera",
+      position: "Medium Data Engineer",
+      startDate: "Aug 2021",
+      endDate: "Dec 2023",
+      summary: [ [
+    "Designed and executed data strategies to support fully digital financial solutions and improve organizational analytical maturity.",
+    "Led cross-functional collaboration across data engineering, analytics and machine learning initiatives to scale data-driven products and decision-making.",
+    "Developed modern cloud-based data infrastructure on AWS to centralize and process enterprise data using next-generation Data Lake architectures.",
+    "Built and maintained Data Lakehouse pipelines using PySpark, Delta Lake and Databricks to deliver analytics-ready datasets.",
+    "Implemented serverless BI solutions using AWS Athena to optimize data consumption costs and improve scalability.",
+    "Supported experimentation, analytics and machine learning workflows by creating reliable and scalable data platforms.",
+  ],
     {
-      company: "Driveer",
-      position: "Frontend Developer",
-      startDate: "Jun 2015",
-      endDate: "Oct 2016",
+      company: "Nilsen",
+      position: "Data Scientist",
+      startDate: "Jun 2018",
+      endDate: "Oct 2022",
       summary:
-        "Developed and integrated a real-time vehicle tracking system using WebSockets, improving accuracy and data update in the application. This functionality increased user satisfaction by 30% and reduced customer service inquiries by 25%.",
+        "Work to optimize our audit data requests by enhancing current methods and/or converting legacy programs to current technology.",
     },
   ],
   projects: [
